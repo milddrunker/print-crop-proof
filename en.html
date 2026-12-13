@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fafafa">
+<meta name="description" content="Save five art crops or a 4 × 6 inch heart locket photo sheet. Your artwork stays on this device.">
+<title>Print Crop Proof — Check your print before you cut</title>
+<style>*{box-sizing:border-box}html{color-scheme:light;--ink:#162039;--blue:#2549d8;--mute:#56627b;--rule:#dfe3ec;--soft:#eff2f8;--tint:#f6f8fc;background:#f6f7fb;color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;font-size:16px}body,h1,h2,h3,p{margin:0}body{min-width:300px}p{line-height:1.55;color:var(--mute)}a,button{touch-action:manipulation}button,a,input,summary{font:inherit}button,a{transition:background .18s,color .18s}button{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:12px 18px;border:1px solid transparent;border-radius:10px;font-size:.94rem;font-weight:620;line-height:1.3;cursor:pointer;color:var(--ink);white-space:nowrap}button:disabled{opacity:.55;cursor:wait}button:focus-visible,canvas:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #f2973c;outline-offset:3px}.primary{background:var(--blue);color:white;box-shadow:0 2px 3px #243ecd16}.primary:hover{background:#1537b4}.lite{background:white;border-color:#d8dfed}.lite:hover{background:var(--tint)}.plain{padding:6px 0;background:transparent;color:#284bc8;font-size:.89rem}.plain:hover{text-decoration:underline}.bar{background:white;border-bottom:1px solid var(--rule)}.wrap{width:min(1224px,93%);margin:0 auto}.top,.intro,.line,.actions,.tools,.poll,footer,.slide,.wordmark,.local,nav{display:flex;align-items:center;gap:12px}.top,.line,.intro,.tools,.poll,footer{justify-content:space-between}.top{min-height:74px}.wordmark{font-weight:745;letter-spacing:-.04em;font-size:1.28rem}.local,.small,#tag,#summary,#details,footer{font-size:.88rem;color:var(--mute)}.local{gap:7px}nav{gap:3px;background:#f0f2f7;border-radius:11px;padding:4px}nav a{color:#4b5870;text-decoration:none;font-size:.94rem;border-radius:8px;padding:8px 17px;font-weight:570}nav a[aria-current]{background:white;color:#172b61;box-shadow:0 1px 4px #1f244526}.intro{margin:34px 0 24px}.intro p{margin-top:9px}h1{font-size:clamp(2rem,3vw,2.65rem);line-height:1.12;font-weight:725;letter-spacing:-.05em}h2{font-size:1.18rem;line-height:1.25;letter-spacing:-.03em}h3{font-size:1rem;letter-spacing:-.015em}.layout{display:grid;grid-template-columns:minmax(0,35fr) minmax(0,65fr);gap:20px}.panel,.poll{background:white;border:1px solid var(--rule);border-radius:19px;box-shadow:0 2px 6px #18346906}.panel{padding:23px 24px;min-width:0;display:flex;flex-direction:column}.panel>.line:first-child{margin-bottom:18px}.source>#artControl,.source>#lockControl{margin-top:auto;border-top:1px solid var(--rule);padding-top:10px}#tag{max-width:55%;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;color:#284bc8;background:#eef2ff;padding:4px 10px;border-radius:20px;font-weight:550}#well,.back,.sheetGrid{background-color:#eef0f6;background-image:radial-gradient(#d3d9e5 .9px,transparent .9px);background-size:11px 11px;border-radius:11px;display:grid;place-items:center;overflow:hidden}#well{height:clamp(270px,25vw,335px);padding:16px}#well.drag{outline:3px dashed var(--blue)}canvas{display:block;max-width:100%}#master{touch-action:none;cursor:crosshair;box-shadow:0 4px 12px #14245520}#fileLabel{max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.source>.small{margin:12px 0 16px}.slide{font-size:.9rem;margin-top:11px}.slide input{flex:1;min-width:30px;cursor:pointer;accent-color:var(--blue)}.slide output{font-variant-numeric:tabular-nums;text-align:right;min-width:37px}.preview{justify-content:flex-start}.preview>.line:first-child{min-height:27px}#grid{display:grid;gap:16px 13px;grid-template-columns:repeat(6,minmax(0,1fr))}article{grid-column:span 2;min-width:0}article:nth-child(n+4){grid-column:span 3}.back{height:clamp(134px,11vw,156px);padding:11px;cursor:pointer;border:0;width:100%;position:relative}.back:hover{background-color:#e4e8f4}.back canvas{box-shadow:0 2px 6px #13265228}.ratio{display:flex;align-items:baseline;gap:5px;justify-content:space-between;margin-top:8px;font-size:.93rem}.ratio strong{letter-spacing:-.025em}.ratio span{font-size:.81rem;color:#525f78;font-variant-numeric:tabular-nums}.ratio .border{color:#98511a}.note{font-size:.91rem;color:#384771;padding:12px 14px;line-height:1.45;background:#f1f4ff;border-radius:10px;margin:17px 0;overflow-wrap:anywhere}.tools{margin-top:auto}#details{line-height:1.5;max-width:64%}.sheetGrid{grid-template-columns:1.16fr 1fr;gap:25px;padding:18px 24px}.sheetGrid>div{display:flex;flex-direction:column;gap:9px}.sheetGrid p{font-size:.9rem;color:#374562}.sheetGrid #paper{max-height:365px;width:auto;height:100%;object-fit:contain;box-shadow:0 3px 12px #1b253421}#closeup{width:146px;align-self:center}#progress:not(:empty){font-size:.9rem;margin-top:9px;color:#305b49}#err{color:#922821;background:#fff4ef;border-radius:10px;padding:13px 16px;margin-bottom:16px}.poll{padding:22px 24px;margin-top:18px;gap:22px}.poll p{font-size:.94rem;margin-top:6px}.poll .small{font-size:.83rem}.pollbuttons{display:flex;gap:9px;align-items:center;flex-wrap:wrap;justify-content:flex-end;min-width:300px}.pollbuttons p:empty{display:none}footer{padding:22px 2px 32px;align-items:flex-start;line-height:1.5}details{max-width:545px;text-align:right}details p{font-size:.9rem;margin-top:10px;text-align:left}summary{cursor:pointer;font-weight:590}#lockControl .line{margin-top:8px}#summary{font-weight:520;text-align:right}body.modal{overflow:hidden}dialog{max-width:min(92%,850px);max-height:94dvh;border:0;border-radius:15px;color:inherit;padding:18px}dialog::backdrop{background:#0c142dbf}dialog canvas{max-height:70dvh;margin:14px auto 0;object-fit:contain}dialog .line{flex-wrap:wrap}dialog .small{margin-top:10px}body [hidden]{display:none!important}
+@media (max-width:1040px){.wrap{width:95%}.layout{gap:13px;grid-template-columns:minmax(0,36fr) minmax(0,64fr)}.panel{padding:18px 16px}.ratio{flex-wrap:wrap}.intro{align-items:flex-start;gap:17px}.local{font-size:.82rem}.intro p{max-width:48ch}.tools{flex-wrap:wrap}#details{max-width:100%}.panel .plain{font-size:.85rem}#well{height:270px}.actions{gap:8px}.sheetGrid{gap:14px;padding:16px}.pollbuttons{min-width:175px}}
+@media (max-width:800px){.local{display:none}.intro{display:block;margin:25px 0 16px}.actions{margin-top:16px}.layout{grid-template-columns:1fr}.wrap{width:min(91%,640px)}.panel{padding:19px}.bar .wrap{width:93%}.top{min-height:64px}.wordmark{font-size:1.08rem;gap:7px}.wordmark svg{width:26px}#well{height:300px}.back{height:139px}.poll,footer{align-items:flex-start;flex-direction:column}.pollbuttons{justify-content:flex-start;min-width:0}details{text-align:left}.intro p{max-width:100%}.panel .plain{font-size:.93rem}.tools{gap:12px}#details{font-size:.87rem}nav a{font-size:.91rem;padding:8px 12px}#summary{font-size:.84rem}.panel>.line:first-child{margin-bottom:14px}.layout{gap:16px}.slide{margin-top:9px}.poll{gap:15px}.note{font-size:.9rem}}
+@media(max-width:510px){.top{display:block;padding:13px 0 10px}.wordmark{justify-content:center}nav{margin-top:10px}nav a{flex:1;text-align:center}.actions button{flex:1;padding-inline:8px}h1{font-size:2.05rem}.panel{padding:16px}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 10px}article,article:nth-child(n+4){grid-column:span 1}article:last-child{grid-column:span 2}.ratio{font-size:.9rem}#summary{max-width:53%}#download{width:100%}.sheetGrid{grid-template-columns:1.1fr 1fr;padding:12px;gap:12px}.sheetGrid #paper{height:auto;width:100%}.sheetGrid p{font-size:.83rem}.sheetGrid h3{font-size:.94rem}.poll{padding:17px}#closeup{width:95px}.pollbuttons button{padding-inline:12px}#well{height:276px}.back{height:128px}.wrap{width:92%}}
+
+.lang{color:#2144c7;font-size:.94rem;text-decoration:none;padding:6px 9px;border:1px solid #dde1ee;border-radius:8px} .lang:hover{text-decoration:underline} @media(max-width:510px){.top{position:relative}.lang{position:absolute;top:12px;right:0;font-size:.8rem;padding:4px 6px}.wordmark{justify-content:flex-start}}</style>
+</head>
+<body>
+<header class="bar">
+<div class="wrap top"><div class="wordmark"><svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path fill="#2747e8" d="M1 0h26v26H1z"/><path fill="none" stroke="#1a2443" stroke-width="3.2" d="M11 10h23v24H11z"/><path stroke="#fff" stroke-width="3.2" fill="none" d="M11 26V10h16"/></svg>Print Crop Proof</div>
+<nav aria-label="Tool"><a id="artLink" href="#prints" aria-current="page">Art prints</a><a id="lockLink" href="#locket">Heart lockets</a></nav>
+<div class="local"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="17" height="17" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7.5 10V7a4.5 4.5 0 1 1 9 0v3M12 15v3"/></svg>Images stay on your device</div><a class="lang" href="./" hreflang="zh-Hans" title="Change language and reset">中文</a></div>
+</header>
+<main class="wrap">
+<section class="intro">
+<div><h1 id="title">One artwork, five print sizes.</h1><p id="lead">Draw a box around what must stay. Each crop moves to keep it in frame.</p></div>
+<div class="actions"><button id="demo" class="lite">Reset sample</button><button id="upload" class="primary"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg>Choose image</button><input type="file" accept="image/jpeg,image/png,image/webp" id="picker" hidden></div>
+</section>
+<div role="alert" id="err" hidden></div>
+<div class="layout">
+<section class="source panel">
+<div class="line"><h2>Original</h2><span id="tag">Sample</span></div>
+<div id="well"><canvas id="master" width="690" height="690" tabindex="0" aria-label="Draw a box to protect part of the art. Use arrow keys to move, plus and minus to resize."></canvas></div>
+<div class="line small"><span id="fileLabel">Coastline</span><span id="dim"></span></div>
+<div id="artControl"><div class="line"><button class="plain" id="all">Keep entire image</button><button class="plain" id="clear">Center crop</button></div>
+<div class="slide"><label for="pad">Extra space</label><input type="range" id="pad" min="0" max="8" value="2" step="1"><output id="padding" for="pad">2%</output></div>
+</div>
+<div id="lockControl" hidden><div class="slide"><label for="zoom">Zoom</label><input type="range" id="zoom" min="100" max="300" value="100" step="5"><output id="zoomOut" for="zoom">1×</output></div><div class="line"><span class="small">Drag the heart to position it.</span><button class="plain" id="recenter">Recenter</button></div></div>
+</section>
+<section class="preview panel">
+<div class="line"><h2 id="heading">Print previews</h2><span id="summary"></span></div>
+<div id="artResult"><div id="grid"></div>
+<div class="note" id="fitnote"></div>
+</div>
+<div id="lockResult" hidden>
+<div class="sheetGrid"><canvas id="paper" width="1200" height="1800" aria-label="Photo lab sheet"></canvas><div><canvas id="closeup" width="460" height="460" aria-label="Heart crop, enlarged"></canvas><h3>Print at actual size</h3><p>Order a 4 × 6 in print. Turn off cropping and borderless expansion where available.</p><p>Check the 20 mm line with a ruler first. Cut one copy to test the fit.</p></div></div>
+<div class="note" id="lockHint"></div>
+</div>
+<div class="tools"><div id="details"></div><button id="download" class="primary">Download five JPGs</button></div>
+<p id="progress" role="status" aria-live="polite"></p>
+</section></div>
+<aside class="poll"><div><h2>Did the crop keep the details you wanted?</h2><p>An optional poll is at the bottom of the separate trial page. Your image stays here. Access varies by network.</p></div><a class="lang" id="give" rel="noopener noreferrer" target="_blank" style="white-space:nowrap" href="https://print-crop-proof.friendlyden8.chatgpt.site/">Open feedback page</a></aside>
+<footer><div>JPG, PNG or WebP · up to 36 megapixels and 30 MB · RGB output</div><details><summary>How it works &amp; privacy</summary>
+<p>Use photos or artwork you have permission to process. Your files, crop and file names are handled by your browser. We do not upload them. This demo has no click analytics. GitHub may process standard hosting logs. You can also drop one image onto the editor. Replacing it or reloading clears your work. A transparent background is flattened to white.</p>
+<p>For art prints, each result is the largest crop at the given ratio that fits inside the original, up to 6,000 pixels per side. If the selected region needs more room, the full image is fitted inside a white border instead. The extra space slider adds a buffer around your box up to the image edge. The dotted outline is only a guide. Check each preview before ordering prints.</p>
+<p>300 pixels per inch is an output setting, not a promise of detail. Print sizes are estimates. Colors, physical sizes and visible area may vary across labs, paper and frames. The heart template is a starting shape; check the actual opening before trimming.</p>
+</details></footer>
+</main>
+<script>(function(){
+'use strict';
+const $=id=>document.getElementById(id),clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const allRatios=[[2,3],[3,4],[4,5],[11,14],[70,99]];
+const canvas=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+const cx=c=>c.getContext('2d',{alpha:false});
+function cropPlan(W,H,box,padding,pair){
+  const [a,b]=W>H?[pair[1],pair[0]]:pair;
+  const r=a/b, cw=Math.min(W,H*r),ch=cw/r;
+  let x=(W-cw)/2,y=(H-ch)/2,border=false;
+  if(box){
+    const minx=Math.max(0,(box.x-padding)*W),maxx=Math.min(W,(box.x+box.w+padding)*W);
+    const miny=Math.max(0,(box.y-padding)*H),maxy=Math.min(H,(box.y+box.h+padding)*H);
+    border=maxx-minx>cw+1e-6||maxy-miny>ch+1e-6;
+    if(!border){
+      x=clamp(x,Math.max(0,maxx-cw),Math.min(W-cw,minx));
+      y=clamp(y,Math.max(0,maxy-ch),Math.min(H-ch,miny));
+    }
+  }
+  const unit=Math.min(6000/Math.max(a,b),border?Math.max(W/a,H/b):Math.min(W/a,H/b));
+  const t=Math.floor(unit+1e-8);
+  const width=t*a,height=t*b;
+  return {width,height,x,y,cw,ch,border,a,b};
+}
+function renderPlan(c,img,p,cap=Infinity){
+  let scale=Math.min(1,cap/Math.max(p.width,p.height));
+  c.width=Math.max(1,Math.round(p.width*scale));c.height=Math.max(1,Math.round(p.height*scale));
+  const g=cx(c),W=c.width,H=c.height;g.fillStyle='white';g.fillRect(0,0,W,H);g.imageSmoothingQuality='high';
+  if(p.border){
+    const fit=Math.min(W/img.width,H/img.height),w=img.width*fit,h=img.height*fit;
+    g.drawImage(img,(W-w)/2,(H-h)/2,w,h)
+  }else g.drawImage(img,p.x,p.y,p.cw,p.ch,0,0,W,H);
+}
+function jpg300(bytes){
+  // JFIF 1.01, lengths in inches. Canvas strips source EXIF and thumbnails.
+  if(bytes[0]!==255||bytes[1]!==216)throw Error('This browser could not encode a JPEG.');
+  if(bytes[2]===255&&bytes[3]===224&&bytes[6]===74&&bytes[7]===70&&bytes[8]===73&&bytes[9]===70){
+    bytes.set([1,1,44,1,44],13);return bytes;
+  }
+  const out=new Uint8Array(bytes.length+18);
+  out.set([255,216,255,224,0,16,74,70,73,70,0,1,1,1,1,44,1,44,0,0]);
+  out.set(bytes.subarray(2),20);return out
+}
+async function jpg(c){
+  for(const quality of [.96,.91,.86,.81,.74,.65]){
+    const blob=await new Promise(res=>c.toBlob(res,'image/jpeg',quality));
+    if(!blob)throw Error('Could not make the file. Try a smaller original.');
+    if(blob.size<=19900000)return jpg300(new Uint8Array(await blob.arrayBuffer()));
+  }
+  throw Error('This image is too detailed for the file size target. Please try a smaller version.');
+}
+const crcTable=Uint32Array.from({length:256},(_,i)=>{
+  for(let j=0;j<8;j++)i=i&1?0xedb88320^(i>>>1):i>>>1;return i>>>0
+});
+function crc(bytes){let v=-1;for(const b of bytes)v=(v>>>8)^crcTable[(v^b)&255];return (v^-1)>>>0}
+function zip(files){
+  // Plain stored entries. JPEG data is already compressed.
+  const data=[],directory=[];let pos=0,size=0;
+  for(const file of files){
+    const name=new TextEncoder().encode(file.name),n=file.bytes.length;
+    let h=new Uint8Array(30+name.length),d=new DataView(h.buffer);
+    d.setUint32(0,0x04034b50,true);d.setUint16(4,20,true);d.setUint16(12,33,true);
+    d.setUint32(14,crc(file.bytes),true);d.setUint32(18,n,true);d.setUint32(22,n,true);d.setUint16(26,name.length,true);h.set(name,30);
+    const cd=new Uint8Array(46+name.length),v=new DataView(cd.buffer);
+    v.setUint32(0,0x02014b50,true);v.setUint16(4,20,true);cd.set(h.subarray(4,30),6);v.setUint32(42,pos,true);cd.set(name,46);
+    data.push(h,file.bytes);directory.push(cd);pos+=h.length+n;size+=cd.length;
+  }
+  const tail=new Uint8Array(22),t=new DataView(tail.buffer);
+  t.setUint32(0,0x06054b50,true);t.setUint16(8,files.length,true);t.setUint16(10,files.length,true);t.setUint32(12,size,true);t.setUint32(16,pos,true);
+  return new Blob([...data,...directory,tail],{type:'application/zip'});
+}
+function heart(g,x,y,d){
+  // True width d, height 0.94 d. Both widest points land on the contour.
+  g.beginPath();g.moveTo(x+d*.5,y+d*.94);
+  g.bezierCurveTo(x+d*.39,y+d*.8,x,y+d*.57,x,y+d*.275);
+  g.bezierCurveTo(x,y+d*.105,x+d*.11,y,x+d*.255,y);
+  g.bezierCurveTo(x+d*.37,y,x+d*.45,y+d*.055,x+d*.5,y+d*.15);
+  g.bezierCurveTo(x+d*.55,y+d*.055,x+d*.63,y,x+d*.745,y);
+  g.bezierCurveTo(x+d*.89,y,x+d,y+d*.105,x+d,y+d*.275);
+  g.bezierCurveTo(x+d,y+d*.57,x+d*.61,y+d*.8,x+d*.5,y+d*.94);g.closePath()
+}
+function heartRegion(img,focus){
+  const side=Math.min(img.width,img.height/.94)/focus.zoom;
+  return {side,x:clamp(focus.x*img.width-side/2,0,img.width-side),y:clamp(focus.y*img.height-.47*side,0,img.height-side*.94)}
+}
+function heartPhoto(g,x,y,d,img,region,stroke){
+  g.save();heart(g,x,y,d);g.clip();
+  g.drawImage(img,region.x,region.y,region.side,.94*region.side,x,y,d,.94*d);
+  g.restore();heart(g,x,y,d);g.strokeStyle='#72737b';g.lineWidth=stroke;g.stroke()
+}
+const mm=300/25.4;
+const rows=[[28,27,26],[25,24,23],[22,21,20,19],[18,17,16,15,14],[13,12,11,10,9,8,7,6,5]];
+function makeSheet(paper,close,img,focus){
+  const r=heartRegion(img,focus),g=cx(paper),z=cx(close);
+  z.fillStyle='#fff';z.fillRect(0,0,460,460);heartPhoto(z,14,26,432,img,r,1);
+  g.fillStyle='#fff';g.fillRect(0,0,1200,1800);g.fillStyle='#181d30';g.textAlign='left';g.font='600 27px Arial';
+  g.fillText('HEART CUTS    /    WIDTH IN MM',55,83);g.textAlign='right';g.font='25px Arial';g.fillText('4 × 6 IN     •     100%',1144,83);
+  g.imageSmoothingQuality='high';g.textAlign='center';let top=10;
+  for(const row of rows){
+    const span=row.reduce((a,b)=>a+b,0),gap=Math.min(3.5,(93-span)/(row.length-1));
+    let x=(101.6-span-gap*(row.length-1))/2;
+    for(const w of row){
+      const y=top+.47*(row[0]-w);heartPhoto(g,x*mm,y*mm,w*mm,img,r,1.2);g.fillStyle='#32374c';g.font='24px Arial';
+      g.fillText(w,(x+w/2)*mm,(top+row[0]*.94+2.6)*mm);x+=w+gap;
+    }
+    top+=row[0]*.94+5.75;
+  }
+  const y=144*mm,x=5.25*mm;g.strokeStyle='#171b2a';g.lineWidth=2.4;g.beginPath();g.moveTo(x,y);g.lineTo(x+20*mm,y);
+  for(let i=0;i<=20;i++){g.moveTo(x+mm*i,y);g.lineTo(x+mm*i,y-(i%5?8:18))}g.stroke();
+  g.textAlign='left';g.font='24px Arial';g.fillText('20 mm',x+mm*21,y);g.textAlign='right';g.fillText('Check scale before cutting',1143,y);
+  return r;
+}
+function saveFile(blob,name){let u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)}
+
+// Original procedural test print. Draw at the same resolution used for export.
+function sample(){
+  const c=canvas(2400,2700),g=cx(c);
+  g.scale(3,3);
+  const rect=(x,y,w,h,v)=>{g.fillStyle=v;g.fillRect(x,y,w,h)};
+  const disc=(x,y,r,v)=>{g.fillStyle=v;g.beginPath();g.arc(x,y,r,0,2*Math.PI);g.fill()};
+  function path(d,color){g.fillStyle=color;g.fill(new Path2D(d))}
+  let seed=73;
+  const rnd=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296);
+  const ivory='#fff2d4',dark='#122e41';
+  rect(0,0,800,900,ivory);
+  const sky=g.createLinearGradient(0,0,0,500);sky.addColorStop(0,'#f1c16a');sky.addColorStop(1,'#fff2c5');
+  rect(0,0,800,530,sky);
+  disc(513,261,126,'#fc592d');
+  path('M0 186 Q60 178 100 185 L155 174 Q185 160 226 173 Q250 176 268 190 L361 194 L0 198Z',ivory);
+  path('M460 310 Q493 302 512 300 Q548 303 551 305 Q603 285 645 303 L692 304 Q706 296 733 297 L800 305 L800 313Z',ivory);
+  path('M0 416 Q112 348 164 366 L241 340 L304 366 L344 350 L449 413 L497 418 Q560 452 584 466 L0 472Z','#d7874e');
+  path('M800 345 L770 351 L735 346 Q697 376 653 380 L632 407 L598 402 L578 420 L554 421 L540 445 L465 467 L800 490Z','#8c91a3');
+  rect(0,455,800,445,'#229baf');
+  path('M0 227 L63 246 L124 275 L132 301 L198 308 L264 338 L282 394 L315 409 L350 437 L396 472 L0 485Z','#35577b');
+  path('M0 251 L42 259 L111 323 L153 339 L206 356 L222 403 L253 424 L283 457 L328 473 L0 503Z','#1e4955');
+  path('M800 387 L772 409 L713 422 L690 448 L663 461 L612 475 L800 483Z','#234962');
+  for(let i=0;i<145;i++){
+    const y=462+rnd()*382,x=rnd()*820,len=rnd()*95+9;
+    rect(x,y,len,1+rnd()*3.5,rnd()<.6?'#8bd6cf':'#1a7e98');
+  }
+  for(let i=0;i<60;i++){const y=457+rnd()*226;rect(514+(rnd()-.5)*(y-250)*.55,y,rnd()*48+4,1+rnd()*3,ivory)}
+  function boat(x,y,s){
+    g.save();g.translate(x,y);g.scale(s,s);
+    path('M-76 0 L67 0 L50 14 L-53 14Z',dark);
+    rect(-3,-180,3.6,182,dark);
+    path('M-7 -175 L-10 -12 L-75 -12Z',ivory);
+    path('M4 -138 Q45 -88 59 -18 L4 -15Z','#ffd98a');
+    rect(-57,18,98,2,ivory);rect(-39,26,78,2,'#136e86');g.restore();
+  }
+  boat(461,612,.98);boat(603,533,.31);
+  path('M0 500 L57 479 L114 519 L202 560 L239 627 L298 646 L357 744 L434 756 L525 842 L582 900 H0Z','#f4753c');
+  path('M0 511 L76 535 L162 591 L195 660 L262 678 L301 762 L392 814 L448 900 H0Z','#1a4b48');
+  path('M800 625 L727 668 L718 695 L691 700 L636 773 L574 797 L484 900 H800Z',dark);
+  for(let i=0;i<34;i++){const x=rnd()*335,y=612+.71*x+rnd()*115;disc(x,y,15+rnd()*43,i%2?'#123f3d':'#246451')}
+  for(let i=0;i<61;i++){const x=rnd()*290,y=616+.7*x+rnd()*110;disc(x,y,rnd()*6+1,i%3?'#ff9c4a':'#f9d797')}
+  for(let i=0;i<14;i++){
+    const x=777-i*10,y=860-rnd()*96;
+    path('M'+x+' 900 Q'+(x-20)+' '+y+' '+(x-115*rnd())+' '+(y-84*rnd())+' Q'+(x+10)+' '+(y-20)+' '+(x+17)+' 900Z','#276657')
+  }
+  for(let i=0;i<5;i++){
+    g.save();g.translate(306+56*i,145+Math.sin(i*1.7)*42);g.rotate(-.2+.27*rnd());g.scale(.38+rnd()*.34,.48);
+    path('M-30 0 Q-19 -8 0 4 Q21 -12 41 -2 Q21 -2 0 12 Q-19 -3 -30 0Z',dark);g.restore()
+  }
+  g.fillStyle=dark;g.font='700 22px Arial';g.fillText('C O S T A',58,71);
+  g.fillStyle=ivory;g.font='italic 32px Georgia';g.fillText('Mare',648,848);
+  for(let i=0;i<96000;i++){
+    g.fillStyle=i%2?'rgba(18,43,64,.097)':'rgba(255,244,209,.13)';g.fillRect(rnd()*800,rnd()*900,.45+rnd()*1.3,.5+rnd()*1.4)
+  }
+  return c
+}
+
+let img=sample(),isSample=true,artName='Costa',mode='prints',focus,box,plans=[],drag=null,busy=false,loadId=0;
+const master=$('master'),paper=$('paper'),grid=$('grid'),hosted=false;
+const status=s=>$('progress').textContent=s;
+function error(msg=''){$('err').hidden=!msg;$('err').textContent=msg}
+function reset(){
+  box=isSample?{x:.37,y:.143,w:.56,h:.82}:{x:.2,y:.2,w:.6,h:.6};
+  focus={x:isSample?.61:.5,y:isSample?.467:.5,zoom:isSample?1.25:1};
+  $('pad').value=2;$('zoom').value=focus.zoom*100;
+  status('');error();display();
+}
+function display(){
+  const lock=mode==='locket';
+  $('title').textContent=lock?'A photo that fits your locket.':'One artwork, five print sizes.';
+  $('lead').textContent=lock?'Slide the heart over your photo. Print 24 widths from 5 to 28 mm on one sheet.':'Draw a box around what must stay. Each crop moves to keep it in frame.';
+  $('heading').textContent=lock?'Cut sheet':'Print previews';
+  $('download').textContent=lock?'Save 4 × 6 JPG':'Save 5 JPGs as ZIP';
+  for(const id of ['lockControl','lockResult'])$(id).hidden=!lock;
+  for(const id of ['artControl','artResult'])$(id).hidden=lock;
+  for(const [id,on] of [['artLink',!lock],['lockLink',lock]])if(on)$(id).setAttribute('aria-current','page');else $(id).removeAttribute('aria-current');
+  $('tag').textContent=isSample?'Sample':'Your image';$('fileLabel').textContent=artName;
+  $('dim').textContent=img.width+' × '+img.height+' px';
+  master.setAttribute('aria-label',lock?'Move the heart with the arrow keys or by dragging.':'Mark the area to keep by dragging. Arrow keys move it. Plus and minus change its size.');
+  $('demo').textContent=isSample?'Reset sample':'Use sample';
+  $('upload').lastChild.nodeValue=lock?'Choose photo':'Choose image';
+  draw();document.getElementById("give").hash=mode
+}
+function fitCanvas(c,parent,space){
+  const r=Math.min((parent.clientWidth-space*2)/c.width,(parent.clientHeight-space*2)/c.height);
+  c.style.width=Math.max(1,Math.round(c.width*r))+'px';c.style.height=Math.max(1,Math.round(c.height*r))+'px'
+}
+function drawMain(){
+  const k=1100/Math.max(img.width,img.height);master.width=Math.round(img.width*k);master.height=Math.round(img.height*k);
+  const W=master.width,H=master.height,g=cx(master);
+  g.imageSmoothingQuality='high';g.fillStyle='#fff';g.fillRect(0,0,W,H);g.drawImage(img,0,0,W,H);
+  fitCanvas(master,$('well'),16);
+  if(mode==='prints'&&!box)return;
+  const q=W/Math.max(1,master.clientWidth),mark=()=>{
+    if(mode==='locket'){const r=heartRegion(img,focus);heart(g,r.x*k,r.y*k,r.side*k)}
+    else{g.beginPath();g.rect(W*box.x,H*box.y,box.w*W,box.h*H)}
+  };
+  mark();g.rect(0,0,W,H);g.fillStyle='rgba(10,19,42,.39)';g.fill('evenodd');
+  mark();g.strokeStyle='#102047';g.lineWidth=3*q;g.stroke();
+  g.strokeStyle='white';g.lineWidth=2*q;g.setLineDash([6*q,4*q]);g.stroke();
+  if(mode==='prints'){
+    g.setLineDash([]);g.fillStyle='#fff';g.strokeStyle='#102047';g.lineWidth=1*q;
+    for(const xx of [box.x,box.x+box.w])for(const yy of [box.y,box.y+box.h]){
+      g.beginPath();g.arc(W*xx,H*yy,4*q,0,Math.PI*2);g.fill();g.stroke()
+    }
+  }
+}
+const artLabel=(p,i)=>i===4?'A series':p.a+' ∶ '+p.b;
+function size(p){return (p.width/300).toFixed(1)+' × '+(p.height/300).toFixed(1)+' in'}
+function renderResults(){
+  if(mode==='locket'){
+    $('zoomOut').textContent=Number(focus.zoom.toFixed(2))+'×';
+    let r=makeSheet(paper,$('closeup'),img,focus);
+    $('summary').textContent='24 hearts · 5–28 mm';
+    $('details').textContent='1,200 × 1,800 px · 300 ppi · JPG';
+    $('lockHint').textContent=(r.side<28*mm?'Low resolution at 28 mm. Try zooming out. ':'')+'Sizes are widths. The heart height is 94% of its width. Openings vary, so leave a little room when trimming.';
+    return;
+  }
+  const pad=+$('pad').value/100;$('padding').textContent=$('pad').value+'%';
+  plans=allRatios.map(pair=>cropPlan(img.width,img.height,box,pad,pair));
+  let edges=0;
+  if(!grid.children.length){
+    for(let i=0;i<5;i++){
+      const a=document.createElement('article');
+      a.innerHTML='<button class="back"><canvas></canvas></button><div class="ratio"><strong></strong><span></span></div>';
+      a.firstChild.onclick=()=>zoomPreview(i);grid.append(a)
+    }
+  }
+  plans.forEach((p,i)=>{
+    const a=grid.children[i],c=a.querySelector('canvas'),s=a.querySelector('span'),title=artLabel(p,i);
+    renderPlan(c,img,p,590);fitCanvas(c,c.parentNode,11);a.querySelector('strong').textContent=title;
+    s.textContent=p.border?'White border':size(p);s.className=p.border?'border':'';
+    a.firstChild.setAttribute('aria-label','Enlarge '+title+', '+size(p)+(p.border?', with border':''));
+    if(p.border)edges++;
+  });
+  $('summary').textContent=edges?(5-edges)+' crops · '+edges+' with border':box?'5 crops · selection kept':'5 centered crops';
+  $('fitnote').textContent=edges?'White borders keep your whole image where the selection is too wide or tall. Draw a smaller box to reduce borders.':box?'All five crops fit your selection. Select a preview to check the edges and print size.':'Center cropping can cut off details. Draw a box on the original to protect them.';
+  $('details').textContent='300 ppi · No upscaling · Each JPG under 20 MB';
+}
+let frame;
+function draw(){drawMain();cancelAnimationFrame(frame);frame=requestAnimationFrame(renderResults)}
+function zoomPreview(i){
+  const p=plans[i];if(!p)return;
+  const d=document.createElement('dialog');d.setAttribute('aria-label','Detailed preview');
+  d.innerHTML='<div class="line"><h2></h2><button class="lite">Close</button></div><canvas></canvas><p class="small"></p>';
+  d.querySelector('h2').textContent=artLabel(p,i)+'  ·  '+size(p);
+  d.querySelector('p').textContent=p.width+' × '+p.height+' pixels at 300 ppi'+(p.border?' · White border included':'');
+  renderPlan(d.querySelector('canvas'),img,p,1550);document.body.append(d);d.querySelector('button').onclick=()=>d.close();
+  d.onclose=()=>{d.remove();document.body.classList.remove('modal')};document.body.classList.add('modal');d.showModal()
+}
+function point(e){const r=master.getBoundingClientRect();return{x:clamp((e.clientX-r.left)/r.width,0,1),y:clamp((e.clientY-r.top)/r.height,0,1)}}
+function moveBox(x,y){box.x=clamp(x,0,1-box.w);box.y=clamp(y,0,1-box.h)}
+function placeFocus(x,y){
+  const r=heartRegion(img,focus);
+  focus.x=clamp(x,.5*r.side/img.width,1-.5*r.side/img.width);
+  focus.y=clamp(y,.47*r.side/img.height,1-.47*r.side/img.height)
+}
+master.onpointerdown=e=>{
+  if(e.button!==0||busy)return;
+  const p=point(e);master.setPointerCapture(e.pointerId);drag={...p,id:e.pointerId};
+  if(mode==='locket')placeFocus(p.x,p.y);
+  else if(box){
+    const a=box.x+box.w,b=box.y+box.h;
+    for(let x of [box.x,a])for(let y of [box.y,b]){
+      if(Math.hypot((x-p.x)*master.clientWidth,(y-p.y)*master.clientHeight)<13){
+        drag.x=x===box.x?a:box.x;drag.y=y===box.y?b:box.y;drag.handle=true
+      }
+    }
+    if(e.shiftKey&&!drag.handle&&p.x>=box.x&&p.y>=box.y&&p.x<=a&&p.y<=b)drag.prev={...box}
+  }
+  status('');draw()
+};
+master.onpointermove=e=>{
+  if(!drag||e.pointerId!==drag.id||busy)return;
+  const p=point(e),w=Math.abs(p.x-drag.x),h=Math.abs(p.y-drag.y);
+  if(mode==='locket')placeFocus(p.x,p.y);
+  else if(drag.prev)moveBox(drag.prev.x+p.x-drag.x,drag.prev.y+p.y-drag.y);
+  else if(w>.01&&h>.01)box={x:Math.min(p.x,drag.x),y:Math.min(p.y,drag.y),w,h};
+  draw()
+};
+master.onpointercancel=master.onlostpointercapture=master.onpointerup=()=>{drag=null};
+master.onkeydown=e=>{
+  if(!['ArrowUp','ArrowRight','ArrowLeft','ArrowDown','-','+','='].includes(e.key)||busy)return;
+  e.preventDefault();const dx=e.key==='ArrowRight'?.02:e.key==='ArrowLeft'?-.02:0,dy=e.key==='ArrowUp'?-.02:e.key==='ArrowDown'?.02:0;
+  if(mode==='locket')placeFocus(focus.x+dx,focus.y+dy);
+  else{
+    box=box||{x:.25,y:.25,w:.5,h:.5};
+    const adjust=(dx||dy)?0:e.key==='-'?-.04:.04;box.w=clamp(box.w+adjust,.04,1);box.h=clamp(box.h+adjust,.04,1);moveBox(box.x+dx-adjust/2,box.y+dy-adjust/2)
+  }
+  draw()
+};
+async function loadFile(file){
+  if(!file||busy)return;const token=++loadId;
+  try{
+    if(!['image/png','image/jpeg','image/webp'].includes(file.type))throw Error('Please choose one JPG, PNG or WebP image.');
+    if(file.size>30000000)throw Error('Use a file under 30 MB. Your current image has not changed.');
+    const src=URL.createObjectURL(file),next=new Image();
+    try{next.src=src;await next.decode()}finally{URL.revokeObjectURL(src)}
+    if(token!==loadId)return;
+    const w=next.naturalWidth,h=next.naturalHeight;
+    if(w*h>36e6||Math.max(w,h)>14000||Math.min(w,h)<180||Math.max(w/h,h/w)>8)throw Error('Use 180–14,000 px per side, at most 36 megapixels and no wider or taller than 8:1.');
+    img=next;isSample=false;artName=file.name;reset()
+  }catch(e){if(token===loadId)error(e instanceof DOMException?'That file could not be decoded. Try another JPG or PNG.':e.message)}
+}
+function lockControls(state){
+  busy=state;
+  for(const id of ['upload','demo','pad','zoom','all','clear','recenter','download'])$(id).disabled=state;
+}
+async function download(){
+  if(busy)return;drag=null;error();lockControls(true);renderResults();
+  const base=(artName.replace(/\.[^.]+$/,'').replace(/[^a-z0-9_-]+/gi,'-').replace(/^-+|-+$/g,'').slice(0,32)||'my-print');
+  try{
+    if(mode==='locket'){
+      const bytes=await jpg(paper);
+      saveFile(new Blob([bytes],{type:'image/jpeg'}),base+'-heart-4x6.jpg');status('Sheet ready. Check the printed scale before cutting.');return;
+    }
+    const files=[],c=canvas(1,1);const intended=plans.slice();
+    for(const [i,p] of intended.entries()){
+      status('Preparing JPG '+(i+1)+' of 5…');renderPlan(c,img,p);
+      const bytes=await jpg(c),label=i===4?'A-series':p.a+'x'+p.b;
+      files.push({name:base+'-'+label+'-'+p.width+'x'+p.height+'.jpg',bytes});
+      c.width=c.height=1;
+    }
+    const pack=zip(files);saveFile(pack,base+'-prints.zip');status('ZIP ready · '+(pack.size/1e6).toFixed(1)+' MB. Unzip it to use the five JPGs.')
+  }catch(e){error(e.message);status('')}finally{lockControls(false);if(mode!==getMode())route()}
+}
+$('demo').onclick=()=>{loadId++;img=sample();artName='Costa';isSample=true;reset()};
+$('upload').onclick=()=>$('picker').click();
+$('picker').onchange=e=>{loadFile(e.target.files[0]);e.target.value=''};
+$('all').onclick=()=>{box={x:0,y:0,w:1,h:1};status('');draw()};
+$('clear').onclick=()=>{box=null;status('');draw()};
+$('pad').oninput=()=>{status('');draw()};
+$('zoom').oninput=()=>{focus.zoom=+$('zoom').value/100;placeFocus(focus.x,focus.y);status('');draw()};
+$('recenter').onclick=()=>{placeFocus(.5,.5);status('');draw()};
+$('download').onclick=download;
+window.addEventListener('dragover',e=>{e.preventDefault();$('well').classList.add('drag')});
+window.addEventListener('dragleave',()=>$('well').classList.remove('drag'));
+window.addEventListener('drop',e=>{e.preventDefault();$('well').classList.remove('drag');if(e.dataTransfer.files.length!==1)error('Drop one image at a time.');else loadFile(e.dataTransfer.files[0])});
+window.addEventListener('resize',()=>{if(!busy)draw()});
+function getMode(){return location.hash==='#locket'?'locket':'prints'}
+function route(){if(busy)return;mode=getMode();status('');error();drag=null;display()}
+window.addEventListener('hashchange',route);mode=getMode();reset();
+
+})();
+</script>
+</body></html>
