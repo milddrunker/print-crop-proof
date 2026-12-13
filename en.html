@@ -11,7 +11,19 @@
 @media (max-width:800px){.local{display:none}.intro{display:block;margin:25px 0 16px}.actions{margin-top:16px}.layout{grid-template-columns:1fr}.wrap{width:min(91%,640px)}.panel{padding:19px}.bar .wrap{width:93%}.top{min-height:64px}.wordmark{font-size:1.08rem;gap:7px}.wordmark svg{width:26px}#well{height:300px}.back{height:139px}.poll,footer{align-items:flex-start;flex-direction:column}.pollbuttons{justify-content:flex-start;min-width:0}details{text-align:left}.intro p{max-width:100%}.panel .plain{font-size:.93rem}.tools{gap:12px}#details{font-size:.87rem}nav a{font-size:.91rem;padding:8px 12px}#summary{font-size:.84rem}.panel>.line:first-child{margin-bottom:14px}.layout{gap:16px}.slide{margin-top:9px}.poll{gap:15px}.note{font-size:.9rem}}
 @media(max-width:510px){.top{display:block;padding:13px 0 10px}.wordmark{justify-content:center}nav{margin-top:10px}nav a{flex:1;text-align:center}.actions button{flex:1;padding-inline:8px}h1{font-size:2.05rem}.panel{padding:16px}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 10px}article,article:nth-child(n+4){grid-column:span 1}article:last-child{grid-column:span 2}.ratio{font-size:.9rem}#summary{max-width:53%}#download{width:100%}.sheetGrid{grid-template-columns:1.1fr 1fr;padding:12px;gap:12px}.sheetGrid #paper{height:auto;width:100%}.sheetGrid p{font-size:.83rem}.sheetGrid h3{font-size:.94rem}.poll{padding:17px}#closeup{width:95px}.pollbuttons button{padding-inline:12px}#well{height:276px}.back{height:128px}.wrap{width:92%}}
 
-.lang{color:#2144c7;font-size:.94rem;text-decoration:none;padding:6px 9px;border:1px solid #dde1ee;border-radius:8px} .lang:hover{text-decoration:underline} @media(max-width:510px){.top{position:relative}.lang{position:absolute;top:12px;right:0;font-size:.8rem;padding:4px 6px}.wordmark{justify-content:flex-start}}</style>
+.lang{color:#2144c7;font-size:.94rem;text-decoration:none;padding:6px 9px;border:1px solid #dde1ee;border-radius:8px} .lang:hover{text-decoration:underline} @media(max-width:510px){.top{position:relative}.lang{position:absolute;top:12px;right:0;font-size:.8rem;padding:4px 6px}.wordmark{justify-content:flex-start}}
+body.feedback main.wrap{max-width:42rem}
+body.feedback main>:not(#poll):not(footer),body.feedback header nav,body.feedback footer>div{display:none}
+body.feedback .poll{display:flex;align-items:stretch;flex-direction:column;padding:clamp(1.15rem,5vw,2rem);gap:1.6rem;margin-top:clamp(1.3rem,6vh,5rem)}
+body.feedback .pollbuttons{justify-content:flex-start;min-width:0}
+body.feedback h1{font-size:clamp(1.5rem,4vw,2rem)}
+body.feedback #fromTrial{border-bottom:1px solid var(--rule);padding-bottom:1.2rem}
+body.feedback #fromTrial p{color:var(--mute);font-size:.95rem}
+body.feedback #pollBody{font-size:1.12rem;line-height:1.65}
+body.feedback .poll .small{font-size:.9rem;margin-top:.85rem;color:var(--mute)}
+body.feedback #retryTrial{align-self:flex-start;color:var(--blue)}
+body.feedback #thanks{font-weight:600;color:#145241}
+</style>
 </head>
 <body>
 <header class="bar">
@@ -47,7 +59,7 @@
 <div class="tools"><div id="details"></div><button id="download" class="primary">Download five JPGs</button></div>
 <p id="progress" role="status" aria-live="polite"></p>
 </section></div>
-<aside class="poll"><div><h2>Did the crop keep the details you wanted?</h2><p>An optional poll is at the bottom of the separate trial page. Your image stays here. Access varies by network.</p></div><a class="lang" id="give" rel="noopener noreferrer" target="_blank" style="white-space:nowrap" href="https://print-crop-proof.friendlyden8.chatgpt.site/">Open feedback page</a></aside>
+<aside class="poll"><div><h2>Did this tool help?</h2><p>The optional poll shows the tool and image type (sample or your own). Only votes are counted. No file or name is sent. Access varies by network.</p></div><a class="lang" id="give" rel="noopener noreferrer" target="_blank" style="white-space:nowrap" href="https://print-crop-proof.friendlyden8.chatgpt.site/">Open feedback page</a></aside>
 <footer><div>JPG, PNG or WebP · up to 36 megapixels and 30 MB · RGB output</div><details><summary>How it works &amp; privacy</summary>
 <p>Use photos or artwork you have permission to process. Your files, crop and file names are handled by your browser. We do not upload them. This demo has no click analytics. GitHub may process standard hosting logs. You can also drop one image onto the editor. Replacing it or reloading clears your work. A transparent background is flattened to white.</p>
 <p>For art prints, each result is the largest crop at the given ratio that fits inside the original, up to 6,000 pixels per side. If the selected region needs more room, the full image is fitted inside a white border instead. The extra space slider adds a buffer around your box up to the image edge. The dotted outline is only a guide. Check each preview before ordering prints.</p>
@@ -249,7 +261,7 @@ function display(){
   master.setAttribute('aria-label',lock?'Move the heart with the arrow keys or by dragging.':'Mark the area to keep by dragging. Arrow keys move it. Plus and minus change its size.');
   $('demo').textContent=isSample?'Reset sample':'Use sample';
   $('upload').lastChild.nodeValue=lock?'Choose photo':'Choose image';
-  draw();document.getElementById("give").hash=mode
+  draw();$('give').hash='feedback-'+(isSample?'demo-':'own-')+mode;document.querySelector('header .lang').hash=mode
 }
 function fitCanvas(c,parent,space){
   const r=Math.min((parent.clientWidth-space*2)/c.width,(parent.clientHeight-space*2)/c.height);
@@ -407,7 +419,8 @@ window.addEventListener('dragover',e=>{e.preventDefault();$('well').classList.ad
 window.addEventListener('dragleave',()=>$('well').classList.remove('drag'));
 window.addEventListener('drop',e=>{e.preventDefault();$('well').classList.remove('drag');if(e.dataTransfer.files.length!==1)error('Drop one image at a time.');else loadFile(e.dataTransfer.files[0])});
 window.addEventListener('resize',()=>{if(!busy)draw()});
-function getMode(){return location.hash==='#locket'?'locket':'prints'}
+function feedbackMatch(){return hosted&&/^#feedback-(demo|own)-(prints|locket)$/.exec(location.hash)}
+function getMode(){return feedbackMatch()?.[2]||(location.hash==='#locket'?'locket':'prints')}
 function route(){if(busy)return;mode=getMode();status('');error();drag=null;display()}
 window.addEventListener('hashchange',route);mode=getMode();reset();
 

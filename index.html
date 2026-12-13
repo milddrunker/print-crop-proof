@@ -11,13 +11,25 @@
 @media (max-width:800px){.local{display:none}.intro{display:block;margin:25px 0 16px}.actions{margin-top:16px}.layout{grid-template-columns:1fr}.wrap{width:min(91%,640px)}.panel{padding:19px}.bar .wrap{width:93%}.top{min-height:64px}.wordmark{font-size:1.08rem;gap:7px}.wordmark svg{width:26px}#well{height:300px}.back{height:139px}.poll,footer{align-items:flex-start;flex-direction:column}.pollbuttons{justify-content:flex-start;min-width:0}details{text-align:left}.intro p{max-width:100%}.panel .plain{font-size:.93rem}.tools{gap:12px}#details{font-size:.87rem}nav a{font-size:.91rem;padding:8px 12px}#summary{font-size:.84rem}.panel>.line:first-child{margin-bottom:14px}.layout{gap:16px}.slide{margin-top:9px}.poll{gap:15px}.note{font-size:.9rem}}
 @media(max-width:510px){.top{display:block;padding:13px 0 10px}.wordmark{justify-content:center}nav{margin-top:10px}nav a{flex:1;text-align:center}.actions button{flex:1;padding-inline:8px}h1{font-size:2.05rem}.panel{padding:16px}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 10px}article,article:nth-child(n+4){grid-column:span 1}article:last-child{grid-column:span 2}.ratio{font-size:.9rem}#summary{max-width:53%}#download{width:100%}.sheetGrid{grid-template-columns:1.1fr 1fr;padding:12px;gap:12px}.sheetGrid #paper{height:auto;width:100%}.sheetGrid p{font-size:.83rem}.sheetGrid h3{font-size:.94rem}.poll{padding:17px}#closeup{width:95px}.pollbuttons button{padding-inline:12px}#well{height:276px}.back{height:128px}.wrap{width:92%}}
 
-.lang{color:#2144c7;font-size:.94rem;text-decoration:none;padding:6px 9px;border:1px solid #dde1ee;border-radius:8px} .lang:hover{text-decoration:underline} @media(max-width:510px){.top{position:relative}.lang{position:absolute;top:12px;right:0;font-size:.8rem;padding:4px 6px}.wordmark{justify-content:flex-start}}h1,h2{letter-spacing:-.025em} .note{line-height:1.6}</style>
+.lang{color:#2144c7;font-size:.94rem;text-decoration:none;padding:6px 9px;border:1px solid #dde1ee;border-radius:8px} .lang:hover{text-decoration:underline} @media(max-width:510px){.top{position:relative}.lang{position:absolute;top:12px;right:0;font-size:.8rem;padding:4px 6px}.wordmark{justify-content:flex-start}}
+body.feedback main.wrap{max-width:42rem}
+body.feedback main>:not(#poll):not(footer),body.feedback header nav,body.feedback footer>div{display:none}
+body.feedback .poll{display:flex;align-items:stretch;flex-direction:column;padding:clamp(1.15rem,5vw,2rem);gap:1.6rem;margin-top:clamp(1.3rem,6vh,5rem)}
+body.feedback .pollbuttons{justify-content:flex-start;min-width:0}
+body.feedback h1{font-size:clamp(1.5rem,4vw,2rem)}
+body.feedback #fromTrial{border-bottom:1px solid var(--rule);padding-bottom:1.2rem}
+body.feedback #fromTrial p{color:var(--mute);font-size:.95rem}
+body.feedback #pollBody{font-size:1.12rem;line-height:1.65}
+body.feedback .poll .small{font-size:.9rem;margin-top:.85rem;color:var(--mute)}
+body.feedback #retryTrial{align-self:flex-start;color:var(--blue)}
+body.feedback #thanks{font-weight:600;color:#145241}
+h1,h2{letter-spacing:-.025em} .note{line-height:1.6}</style>
 </head>
 <body>
 <header class="bar">
 <div class="wrap top"><div class="wordmark"><svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path fill="#2747e8" d="M1 0h26v26H1z"/><path fill="none" stroke="#1a2443" stroke-width="3.2" d="M11 10h23v24H11z"/><path stroke="#fff" stroke-width="3.2" fill="none" d="M11 26V10h16"/></svg>Print Crop Proof</div>
-<nav aria-label="Tool"><a id="artLink" href="#prints" aria-current="page">画作裁切</a><a id="lockLink" href="#locket">心形吊坠</a></nav>
-<div class="local"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="17" height="17" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7.5 10V7a4.5 4.5 0 1 1 9 0v3M12 15v3"/></svg>图片留在本机</div><a class="lang" href="./en.html" hreflang="zh-Hans" title="切换语言会重置当前图片">English</a></div>
+<nav aria-label="工具选择"><a id="artLink" href="#prints" aria-current="page">画作裁切</a><a id="lockLink" href="#locket">心形吊坠</a></nav>
+<div class="local"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="17" height="17" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7.5 10V7a4.5 4.5 0 1 1 9 0v3M12 15v3"/></svg>图片留在本机</div><a class="lang" href="./en.html" hreflang="en" title="切换语言会重置当前图片">English</a></div>
 </header>
 <main class="wrap">
 <section class="intro">
@@ -28,7 +40,7 @@
 <div class="layout">
 <section class="source panel">
 <div class="line"><h2>原图</h2><span id="tag">示例</span></div>
-<div id="well"><canvas id="master" width="690" height="690" tabindex="0" aria-label="Draw a box to protect part of the art. Use arrow keys to move, plus and minus to resize."></canvas></div>
+<div id="well"><canvas id="master" width="690" height="690" tabindex="0" aria-label="框出要保留的部分，用方向键移动选区，加号和减号调整大小。"></canvas></div>
 <div class="line small"><span id="fileLabel">Coastline</span><span id="dim"></span></div>
 <div id="artControl"><div class="line"><button class="plain" id="all">保留整幅画</button><button class="plain" id="clear">居中裁切</button></div>
 <div class="slide"><label for="pad">选区留量</label><input type="range" id="pad" min="0" max="8" value="2" step="1"><output id="padding" for="pad">2%</output></div>
@@ -41,13 +53,13 @@
 <div class="note" id="fitnote"></div>
 </div>
 <div id="lockResult" hidden>
-<div class="sheetGrid"><canvas id="paper" width="1200" height="1800" aria-label="Photo lab sheet"></canvas><div><canvas id="closeup" width="460" height="460" aria-label="Heart crop, enlarged"></canvas><h3>按原尺寸冲印</h3><p>选 4 × 6 英寸（6 寸）相纸，关闭自动裁切和无边距扩印。</p><p>先用尺子核对 20 毫米刻度线，再剪一张试装。</p></div></div>
+<div class="sheetGrid"><canvas id="paper" width="1200" height="1800" aria-label="六寸冲印排版图"></canvas><div><canvas id="closeup" width="460" height="460" aria-label="心形裁切放大预览"></canvas><h3>按原尺寸冲印</h3><p>选 4 × 6 英寸（6 寸）相纸，关闭自动裁切和无边距扩印。</p><p>先用尺子核对 20 毫米刻度线，再剪一张试装。</p></div></div>
 <div class="note" id="lockHint"></div>
 </div>
 <div class="tools"><div id="details"></div><button id="download" class="primary">下载 5 张 JPG</button></div>
 <p id="progress" role="status" aria-live="polite"></p>
 </section></div>
-<aside class="poll"><div><h2>画幅保住了你想留的细节吗？</h2><p>可在独立试用页底部自愿投票。部分网络可能无法打开，图片不会传过去。</p></div><a class="lang" id="give" rel="noopener noreferrer" target="_blank" style="white-space:nowrap" href="https://print-crop-proof.friendlyden8.chatgpt.site/zh.html">打开反馈页</a></aside>
+<aside class="poll"><div><h2>这个工具帮上忙了吗？</h2><p>独立反馈页会显示使用的工具和图片类型（示例或自选）。只在你投票后计数，不传图片或文件名。部分网络可能无法打开。</p></div><a class="lang" id="give" rel="noopener noreferrer" target="_blank" style="white-space:nowrap" href="https://print-crop-proof.friendlyden8.chatgpt.site/zh.html">打开反馈页</a></aside>
 <footer><div>JPG、PNG 或 WebP · 最高 3600 万像素、30 MB · RGB 输出</div><details><summary>使用说明与隐私</summary>
 <p>请使用已获授权的图片。图片、文件名和裁切位置只在浏览器内处理，不上传。演示页不统计点击，GitHub 托管服务可能保留常规访问日志。可以直接拖入一张图片。更换图片、切换语言或刷新会清除当前操作。透明背景会转为白色。</p>
 <p>每张画按比例取尽可能大的区域，最长边不超过 6000 像素。若选区超出裁切范围，将保留整张图并补白。滑块可给选区多留一点空间，最多到原图边缘。虚线不会印出来。下单冲印前请逐一检查。</p>
@@ -246,10 +258,10 @@ function display(){
   for(const [id,on] of [['artLink',!lock],['lockLink',lock]])if(on)$(id).setAttribute('aria-current','page');else $(id).removeAttribute('aria-current');
   $('tag').textContent=isSample?'示例':'本机图片';$('fileLabel').textContent=artName;
   $('dim').textContent=img.width+' × '+img.height+' px';
-  master.setAttribute('aria-label',lock?'Move the heart with the arrow keys or by dragging.':'Mark the area to keep by dragging. Arrow keys move it. Plus and minus change its size.');
+  master.setAttribute('aria-label',lock?'拖动或按方向键移动心形框。':'拖动框出要保留的区域，用方向键移动选区，加号和减号调整大小。');
   $('demo').textContent=isSample?'重置示例':'换回示例';
   $('upload').lastChild.nodeValue=lock?'选择照片':'选择图片';
-  draw();document.getElementById("give").hash=mode
+  draw();$('give').hash='feedback-'+(isSample?'demo-':'own-')+mode;document.querySelector('header .lang').hash=mode
 }
 function fitCanvas(c,parent,space){
   const r=Math.min((parent.clientWidth-space*2)/c.width,(parent.clientHeight-space*2)/c.height);
@@ -300,11 +312,11 @@ function renderResults(){
     const a=grid.children[i],c=a.querySelector('canvas'),s=a.querySelector('span'),title=artLabel(p,i);
     renderPlan(c,img,p,590);fitCanvas(c,c.parentNode,11);a.querySelector('strong').textContent=title;
     s.textContent=p.border?'补白':size(p);s.className=p.border?'border':'';
-    a.firstChild.setAttribute('aria-label','Enlarge '+title+', '+size(p)+(p.border?', with border':''));
+    a.firstChild.setAttribute('aria-label','放大预览 '+title+', '+size(p)+(p.border?'，含白边':''));
     if(p.border)edges++;
   });
   $('summary').textContent=edges?(5-edges)+' 张裁切 · '+edges+' 张补白':box?'五种比例均保留选区':'五种比例均居中裁切';
-  $('fitnote').textContent=edges?'选区放不下时会保留整张图并补白。可尝试缩小选区。':box?'五个画幅都能放下选区。点开预览检查边缘和打印尺寸。':'居中裁切ping can cut off details. Draw a box on the original to protect them.';
+  $('fitnote').textContent=edges?'选区放不下时会保留整张图并补白。可尝试缩小选区。':box?'五个画幅都能放下选区。点开预览检查边缘和打印尺寸。':'居中裁切可能丢失细节。在原图上框出必须保留的区域即可。';
   $('details').textContent='300 ppi · 不放大原图 · 单张 JPG 低于 20 MB';
 }
 let frame;
@@ -407,7 +419,8 @@ window.addEventListener('dragover',e=>{e.preventDefault();$('well').classList.ad
 window.addEventListener('dragleave',()=>$('well').classList.remove('drag'));
 window.addEventListener('drop',e=>{e.preventDefault();$('well').classList.remove('drag');if(e.dataTransfer.files.length!==1)error('一次请拖入一张图片。');else loadFile(e.dataTransfer.files[0])});
 window.addEventListener('resize',()=>{if(!busy)draw()});
-function getMode(){return location.hash==='#locket'?'locket':'prints'}
+function feedbackMatch(){return hosted&&/^#feedback-(demo|own)-(prints|locket)$/.exec(location.hash)}
+function getMode(){return feedbackMatch()?.[2]||(location.hash==='#locket'?'locket':'prints')}
 function route(){if(busy)return;mode=getMode();status('');error();drag=null;display()}
 window.addEventListener('hashchange',route);mode=getMode();reset();
 
